@@ -2,6 +2,12 @@
 
 # Weft Puzzles
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-weft-puzzles — Weft Puzzles — small programming puzzles you solve in Weft-8 assembly, on the machine from Jacquard." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -79,7 +85,6 @@ stopping one square short, and guessing a corridor's length blind.
 
 The page suite boots the real page, picks puzzles, runs programs, peeks at the solution and checks the
 page says *Solved* — because a page that does not work is not a puzzle.
-
 
 ## The Weft-8 family
 
